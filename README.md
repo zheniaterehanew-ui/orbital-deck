@@ -2,6 +2,8 @@
 
 **Competition:** Build with AI — PICO Space Program (Devpost)  
 **Tracks:** Native Spatial SDK Track (Kotlin / Android) + Best Use of Agentic Workflow (`@picoxr/pico-cli` + Google Antigravity)  
+**1080p Live PICO OS 6 Emulator Demo:** https://youtu.be/HibsRxwbW4Y  
+**Direct Installable APK (v1.0.0):** https://github.com/zheniaterehanew-ui/orbital-deck/releases/download/v1.0.0/OrbitalDeck-v1.0.apk  
 **License:** MIT (`LICENSE`)
 
 ![OrbitalDeck in PICO OS 6 Mixed Reality](demo/orbital_hero.png)
